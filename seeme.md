@@ -8,10 +8,6 @@ graph TD;
 ```
 
 ```mermaid
-info
-```
-
-<pre class="mermaid">
 graph TD
     A[Start] --> B{Is it sunny?}
     B -- Yes --> C[Go outside]
@@ -19,7 +15,7 @@ graph TD
     C --> E[Have fun!]
     D --> E
     E ==> F[flopover]
-  </pre>
+```
   my blork dos blork when it dorks.
   
   ## fiddle
